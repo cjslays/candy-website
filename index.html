@@ -50,9 +50,9 @@ a{color:inherit}
 /* ---------- desk background ---------- */
 .desk{position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden;
   background:radial-gradient(120% 90% at 70% 20%, var(--desk) 0%, var(--desk-deep) 100%)}
-.aspens{position:absolute; left:0; right:0; top:0; height:112%; z-index:0; will-change:transform}
-.aspens svg{width:100%; height:100%; display:block}
-.tint{position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(18,36,29,.72) 0%, rgba(22,44,35,.48) 45%, rgba(16,32,26,.74) 100%)}
+.aspens{position:absolute; left:-2%; right:-2%; top:-2%; height:114%; z-index:0; will-change:transform; background:#EBDDBE}
+.aspens img{width:100%; height:100%; display:block; object-fit:cover; object-position:center 70%}
+.tint{position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(40,32,22,.16) 0%, rgba(40,30,20,.06) 45%, rgba(34,24,16,.30) 100%)}
 .item{z-index:2}
 .desk::after{z-index:3; content:""; position:absolute; inset:0; background:radial-gradient(80% 70% at 50% 50%, transparent 50%, rgba(0,0,0,.35) 100%)}
 .item{position:absolute; left:var(--x); top:var(--y); width:calc(var(--w) * 1px * var(--s,1)); will-change:transform}
@@ -69,20 +69,20 @@ a{color:inherit}
 main,header,footer{position:relative; z-index:1}
 
 /* ---------- header ---------- */
-.top{position:fixed; top:0; left:0; right:0; z-index:40; padding-top:env(safe-area-inset-top,0px); background:color-mix(in srgb, var(--desk-deep) 88%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 rgba(255,255,255,.06); transition:box-shadow .3s}
-.top.scrolled{box-shadow:0 1px 0 rgba(255,255,255,.06), 0 8px 24px -10px rgba(0,0,0,.5)}
-body{padding-top:calc(78px + env(safe-area-inset-top,0px))}
+.top{position:fixed; top:0; left:0; right:0; z-index:40; padding-top:env(safe-area-inset-top,0px); background:rgba(251,247,239,.95); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:3px solid #E07A1F; transition:box-shadow .3s}
+.top.scrolled{box-shadow:0 8px 24px -10px rgba(0,0,0,.5)}
+body{padding-top:calc(81px + env(safe-area-inset-top,0px))}
 .top .wrap{display:flex; align-items:center; justify-content:space-between; height:78px; gap:1rem}
 .brand{display:flex; align-items:center; text-decoration:none; border-radius:10px}
 .brand .logo{display:block; height:62px; width:auto; transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .brand:hover .logo{transform:translateY(-2px) scale(1.03)}
 @media (max-width:420px){.brand .logo{height:54px}}
 .nav{display:flex; align-items:center; gap:.35rem}
-.nav a{color:var(--on-desk); text-decoration:none; font-weight:500; font-size:.95rem; padding:.5rem .8rem; border-radius:6px; transition:background .2s}
-.nav a:hover{background:rgba(255,255,255,.1)}
+.nav a{color:#2B2620; text-decoration:none; font-weight:500; font-size:.95rem; padding:.5rem .8rem; border-radius:6px; transition:background .2s}
+.nav a:hover{background:rgba(224,122,31,.14)}
 .nav a.cta{background:var(--hi); color:#17232B; font-weight:700; margin-left:.4rem}
 .nav a.cta:hover{background:#fbe56c}
-.menu-btn{display:none; background:color-mix(in srgb, var(--desk-deep) 88%, transparent); box-shadow:0 4px 12px -4px rgba(0,0,0,.5); border:0; color:var(--on-desk); width:44px; height:44px; border-radius:8px; cursor:pointer}
+.menu-btn{display:none; background:none; border:0; color:#2B2620; width:44px; height:44px; border-radius:8px; cursor:pointer}
 .menu-btn span{display:block; width:22px; height:2px; background:currentColor; margin:5px auto; transition:transform .3s, opacity .2s}
 .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
@@ -93,7 +93,7 @@ body{padding-top:calc(78px + env(safe-area-inset-top,0px))}
     transform-origin:top; transform:scaleY(.9); opacity:0; visibility:hidden; transition:all .22s}
   .nav.open{transform:none; opacity:1; visibility:visible}
   .nav a{color:var(--ink); padding:.8rem 1rem}
-  .nav{top:calc(78px + env(safe-area-inset-top,0px))}
+  .nav{top:calc(81px + env(safe-area-inset-top,0px))}
   .nav a:hover{background:var(--paper-edge)}
   .nav a.cta{margin:.3rem 0 0; text-align:center}
 }
@@ -162,6 +162,7 @@ body{padding-top:calc(78px + env(safe-area-inset-top,0px))}
 .deadlines{color:var(--on-desk)}
 .dl-grid{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:clamp(1.5rem, 5vw, 4rem); align-items:center}
 .dl-grid h2{font-size:clamp(1.8rem, 4vw, 2.6rem); line-height:1.1; letter-spacing:-.025em; margin:0 0 .6rem; font-weight:900}
+.dl-grid > div:first-child{background:color-mix(in srgb, var(--desk-deep) 86%, transparent); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-radius:6px; padding:clamp(1.3rem, 3.5vw, 2.4rem); box-shadow:var(--shadow)}
 .dl-grid > div > p{color:var(--on-desk-soft); margin:0 0 1.6rem; max-width:32em}
 .count{display:flex; align-items:baseline; gap:.9rem; flex-wrap:wrap}
 .count .days{font-size:clamp(4.5rem, 14vw, 8.5rem); font-weight:900; line-height:.85; letter-spacing:-.05em; color:var(--hi); font-variant-numeric:tabular-nums}
@@ -227,7 +228,7 @@ body{padding-top:calc(78px + env(safe-area-inset-top,0px))}
 @media (max-width:640px){.fgrid{grid-template-columns:1fr}}
 
 /* ---------- footer ---------- */
-footer{color:var(--on-desk-soft); padding:3rem 0 4.5rem; font-size:.92rem}
+footer{color:var(--on-desk-soft); padding:3rem 0 4.5rem; font-size:.92rem; background:color-mix(in srgb, var(--desk-deep) 92%, transparent); margin-top:2rem}
 footer .wrap{display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; border-top:1px solid rgba(255,255,255,.12); padding-top:1.5rem}
 footer a{color:var(--on-desk)}
 .fbrand{display:flex; align-items:center; gap:.9rem; flex-wrap:wrap}
@@ -457,53 +458,8 @@ footer a{color:var(--on-desk)}
 
 
   /* ================= Colorado aspen grove (illustrated) ================= */
-  function aspenGrove(){
-    let a = 21; const r = () => (a = (a * 16807) % 2147483647) / 2147483647;
-    const W = 1600, H = 1000;
-    const gold = ['#F2B326','#E9C43F','#DB9A1E','#F5CF55','#C7A93A','#E0AE2E'];
-    let s = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FB6DE"/><stop offset=".6" stop-color="#CFE3EE"/><stop offset="1" stop-color="#EEF0E2"/></linearGradient>
-        <linearGradient id="bark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FBF9F2"/><stop offset=".55" stop-color="#E8E4D8"/><stop offset="1" stop-color="#ABA697"/></linearGradient>
-        <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A650"/><stop offset="1" stop-color="#8C7437"/></linearGradient>
-        <filter id="haze"><feGaussianBlur stdDeviation="1.6"/></filter>
-      </defs>
-      <rect width="${W}" height="${H}" fill="url(#sky)"/>
-      <path d="M0 560 L140 430 L230 480 L360 330 L470 420 L560 360 L700 470 L820 300 L930 400 L1040 340 L1180 450 L1300 320 L1420 410 L1600 350 V${H} H0Z" fill="#8FA7B7"/>
-      <path d="M360 330 L395 365 L375 362 L360 350 L342 368 L330 362Z M820 300 L858 340 L836 336 L820 322 L802 342 L790 336Z M1300 320 L1336 356 L1316 352 L1300 338 L1284 356 L1272 350Z" fill="#F4F7F8"/>
-      <path d="M0 640 L180 560 L330 600 L520 540 L700 610 L900 550 L1100 620 L1300 560 L1600 610 V${H} H0Z" fill="#5E7F6A"/>`;
-    // distant grove
-    let back = '';
-    for(let i=0;i<70;i++){ const x=r()*W, y=560+r()*60; back += `<circle cx="${x}" cy="${y}" r="${18+r()*26}" fill="${gold[i%gold.length]}" opacity=".75"/>`; }
-    for(let i=0;i<46;i++){ const x=r()*W, w=3+r()*4, top=520+r()*60; back += `<rect x="${x}" y="${top}" width="${w}" height="${740-top}" fill="#EDEAE0" opacity=".85"/>`; }
-    s += `<g filter="url(#haze)">${back}</g>`;
-    s += `<rect y="690" width="${W}" height="${H-690}" fill="url(#grass)"/>`;
-    // mid + front trunks
-    const trunks = [];
-    for(let i=0;i<24;i++){ const front = i>=12; trunks.push({x: (i%12)*(W/12) + r()*W/14 + (front?40:0), w: front? 26+r()*22 : 11+r()*9, base: front? 900+r()*100 : 760+r()*50, front}); }
-    function trunk(t){
-      let g = `<rect x="${t.x}" y="-20" width="${t.w}" height="${t.base+20}" fill="url(#bark)"/>`;
-      for(let y=40; y<t.base-20; y+= 28 + r()*60){
-        const k = r();
-        if(k<.35){ const cx=t.x+t.w*(.3+r()*.4), ew=t.w*(.35+r()*.35), eh=3+r()*5;
-          g += `<path d="M${cx-ew} ${y} Q${cx} ${y-eh} ${cx+ew} ${y} Q${cx} ${y+eh} ${cx-ew} ${y}Z" fill="#26241F"/>`; }
-        else if(k<.8){ g += `<rect x="${t.x+t.w*r()*.4}" y="${y}" width="${t.w*(.2+r()*.4)}" height="${1.4+r()*1.4}" rx="1" fill="#3A372F" opacity=".7"/>`; }
-        else { g += `<path d="M${t.x+t.w*.15} ${y} q${t.w*.35} -6 ${t.w*.7} 0 q-${t.w*.35} 10 -${t.w*.7} 0z" fill="#4A463C" opacity=".55"/>`; }
-      }
-      return g;
-    }
-    trunks.filter(t=>!t.front).forEach(t=> s += trunk(t));
-    // mid canopy
-    for(let i=0;i<160;i++){ s += `<circle cx="${r()*W}" cy="${r()*300}" r="${16+r()*30}" fill="${gold[i%gold.length]}" opacity=".9"/>`; }
-    trunks.filter(t=>t.front).forEach(t=> s += trunk(t));
-    // front canopy + fluttering leaves
-    for(let i=0;i<130;i++){ s += `<circle cx="${r()*W}" cy="${-30+r()*200}" r="${20+r()*38}" fill="${gold[(i+2)%gold.length]}"/>`; }
-    for(let i=0;i<120;i++){ const x=r()*W, y=200+r()*760, rr=3+r()*4;
-      s += `<ellipse cx="${x}" cy="${y}" rx="${rr}" ry="${rr*.75}" transform="rotate(${r()*180} ${x} ${y})" fill="${gold[i%gold.length]}" opacity="${.6+r()*.4}"/>`; }
-    return s + `</svg>`;
-  }
   const deskEl = document.getElementById('desk');
-  const grove = document.createElement('div'); grove.className='aspens'; grove.innerHTML = aspenGrove();
+  const grove = document.createElement('div'); grove.className='aspens'; grove.innerHTML = '<img src="assets/taxkeeping-background.webp" alt="" width="1672" height="941" decoding="async">';
   const tint = document.createElement('div'); tint.className='tint';
   deskEl.appendChild(grove); deskEl.appendChild(tint);
 
@@ -614,7 +570,7 @@ footer a{color:var(--on-desk)}
     tx += (mx - tx) * .08; ty += (my - ty) * .08;
     const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
     const p = sy / max;
-    grove.style.transform = `translate3d(${tx*-4}px, ${ty*-3 - p*90}px, 0) scale(1.03)`;
+    grove.style.transform = `translate3d(${tx*-14}px, ${ty*-10 - p*90}px, 0) scale(1.04)`;
     els.forEach(({el,depth})=>{
       el.style.transform = `translate3d(${tx*depth*14}px, ${ty*depth*10 - p*depth*260}px, 0)`;
     });
