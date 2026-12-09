@@ -204,7 +204,12 @@ main,header,footer{position:relative; z-index:1}
 .box label b{color:var(--ink); font-weight:900}
 .box input,.box select,.box textarea{width:100%; font:inherit; font-size:1.05rem; color:var(--ink); background:transparent; border:0; padding:.3rem 0 .15rem; outline:none; border-radius:0}
 .box select{appearance:none; -webkit-appearance:none; cursor:pointer; background-image:linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position:calc(100% - 12px) 55%, calc(100% - 7px) 55%; background-size:5px 5px; background-repeat:no-repeat}
-.box select option{color:#17232B}
+.box select{background-color:var(--paper); color-scheme:light}
+.box select option, .box select optgroup{background-color:#FFFFFF; color:#17232B}
+.box select option:checked{background-color:#F4DC4A; color:#17232B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .box select{color-scheme:dark} :root:not([data-theme="light"]) .box select option{background-color:#24302B; color:#E9EEEB}}
+:root[data-theme="dark"] .box select{color-scheme:dark}
+:root[data-theme="dark"] .box select option{background-color:#24302B; color:#E9EEEB}
 .box textarea{resize:vertical; min-height:8rem; line-height:1.5}
 .box .err{display:none; font-size:.82rem; color:var(--red); font-weight:600}
 .box.invalid{background:color-mix(in srgb, var(--red) 8%, transparent)}
