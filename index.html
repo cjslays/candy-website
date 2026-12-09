@@ -101,10 +101,10 @@ main,header,footer{position:relative; z-index:1}
 
 /* ---------- paper sheets ---------- */
 .sheet{background:var(--paper); color:var(--ink); border-radius:3px; box-shadow:var(--shadow); position:relative}
-.formhead{display:grid; grid-template-columns:auto 1fr auto; align-items:end; gap:1rem; border-bottom:3px solid var(--ink); padding:1.1rem 1.6rem .8rem}
+.formhead{display:grid; grid-template-columns:1fr auto; align-items:end; gap:1rem; border-bottom:3px solid var(--ink); padding:1.1rem 1.6rem .8rem}
 .formhead .fno{font-size:.72rem; line-height:1.1; color:var(--ink-soft)}
 .formhead .fno b{display:block; font-size:1.55rem; font-weight:900; color:var(--ink); letter-spacing:-.02em}
-.formhead .ftitle{font-weight:700; font-size:.95rem; line-height:1.25; border-left:1px solid var(--rule); padding-left:1rem}
+.formhead .ftitle{font-weight:700; font-size:.95rem; line-height:1.25}
 .formhead .ftitle span{display:block; font-weight:400; font-size:.75rem; color:var(--ink-soft)}
 .formhead .fyear{font-size:2.1rem; font-weight:900; line-height:.9; letter-spacing:-.03em}
 .formhead .fyear .o{-webkit-text-stroke:1.5px var(--ink); color:transparent}
@@ -157,7 +157,7 @@ main,header,footer{position:relative; z-index:1}
 @media (max-width:640px){
   .line-btn{grid-template-columns:2.2rem 1fr auto; gap:.7rem}
   .ldetail-in{padding-left:2.9rem; grid-template-columns:1fr}
-  .formhead{grid-template-columns:auto 1fr; padding:1rem 1.2rem .7rem}
+  .formhead{grid-template-columns:1fr; padding:1rem 1.2rem .7rem}
   .formhead .fyear{display:none}
 }
 
@@ -282,7 +282,6 @@ footer a{color:var(--on-desk)}
     <div class="wrap">
       <div class="sheet">
         <div class="formhead">
-          <div class="fno">Form<b>TK-1</b></div>
           <div class="ftitle">Taxkeeping LLC<span>Individual &amp; small business tax services</span></div>
           <div class="fyear">20<span class="o">26</span></div>
         </div>
@@ -308,7 +307,6 @@ footer a{color:var(--on-desk)}
     <div class="wrap">
       <div class="sheet">
         <div class="formhead">
-          <div class="fno">Schedule<b>S</b></div>
           <div class="ftitle">Services offered<span>Select a line to see what's included</span></div>
           <div class="fyear">20<span class="o">26</span></div>
         </div>
@@ -351,7 +349,6 @@ footer a{color:var(--on-desk)}
     <div class="wrap">
       <div class="sheet">
         <div class="formhead">
-          <div class="fno">Part<b>II</b></div>
           <div class="ftitle">How it works<span>From first message to filed return</span></div>
           <div class="fyear">20<span class="o">26</span></div>
         </div>
@@ -371,7 +368,6 @@ footer a{color:var(--on-desk)}
     <div class="wrap">
       <div class="sheet">
         <div class="formhead">
-          <div class="fno">Form<b>TK-C</b></div>
           <div class="ftitle">Request for tax help<span>Goes straight to Candy at Taxkeeping LLC</span></div>
           <div class="fyear">20<span class="o">26</span></div>
         </div>
