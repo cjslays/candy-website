@@ -6,12 +6,12 @@
 <title>Taxkeeping LLC | Tax preparation &amp; bookkeeping</title>
 <meta name="description" content="Taxkeeping LLC prepares individual and business tax returns, helps you keep your books, prepares 1099s, and tracks every deadline.">
 <meta name="theme-color" content="#1B3029">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Taxkeeping LLC | Your taxes, kept.">
 <meta property="og:description" content="Individual and small business tax returns, bookkeeping, 1099s, and year-round tax planning.">
-<meta property="og:image" content="/assets/taxkeeping-logo.svg">
+<meta property="og:image" content="https://taxkeepingllc.com/assets/taxkeeping-aspen-mountains.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,7 +40,7 @@
   --red:#F08A80; --green:#7FD1A6; --on-desk:#E9EEEB; --on-desk-soft:#94A79E; color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth; scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+html{scroll-behavior:smooth; scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px)}
 body{margin:0; font-family:var(--font); color:var(--ink); background:var(--desk); line-height:1.6; font-size:1.0625rem; -webkit-font-smoothing:antialiased; overflow-x:hidden}
 img,svg{max-width:100%}
 a{color:inherit}
@@ -71,27 +71,24 @@ main,header,footer{position:relative; z-index:1}
 /* ---------- header ---------- */
 .top{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; transition:background .3s, box-shadow .3s}
 .top.scrolled{background:color-mix(in srgb, var(--desk-deep) 88%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 rgba(255,255,255,.06)}
-.top .wrap{display:flex; align-items:center; justify-content:space-between; height:72px; gap:1rem}
-.brand{display:flex; align-items:center; gap:.65rem; text-decoration:none; color:var(--on-desk); font-weight:800; font-size:1.15rem; letter-spacing:-.01em}
-.brand .mark{display:grid; place-items:center; filter:drop-shadow(0 4px 8px rgba(0,0,0,.35)); transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
-.brand:hover .mark{transform:rotate(-8deg) scale(1.06)}
-.brand .wm{font-weight:500; font-size:1.3rem; letter-spacing:-.025em; line-height:1}
-.brand .wm b{font-weight:900}
-.brand .wm i{font-style:normal; font-size:.62rem; font-weight:700; letter-spacing:.06em; margin-left:.3rem; vertical-align:.5em; color:var(--hi)}
-.brand small{display:block; font-weight:500; font-size:.74rem; color:var(--on-desk-soft); letter-spacing:0; margin-top:3px}
+.top .wrap{display:flex; align-items:center; justify-content:space-between; height:78px; gap:1rem}
+.brand{display:flex; align-items:center; text-decoration:none; border-radius:10px}
+.brand .logo{display:block; height:58px; width:auto; background:#FFFFFF; padding:4px 12px; border-radius:10px; box-shadow:0 6px 16px -6px rgba(0,0,0,.5); transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.brand:hover .logo{transform:translateY(-2px) scale(1.03)}
+@media (max-width:420px){.brand .logo{height:50px; padding:3px 10px}}
 .nav{display:flex; align-items:center; gap:.35rem}
 .nav a{color:var(--on-desk); text-decoration:none; font-weight:500; font-size:.95rem; padding:.5rem .8rem; border-radius:6px; transition:background .2s}
 .nav a:hover{background:rgba(255,255,255,.1)}
 .nav a.cta{background:var(--hi); color:#17232B; font-weight:700; margin-left:.4rem}
 .nav a.cta:hover{background:#fbe56c}
-.menu-btn{display:none; background:none; border:0; color:var(--on-desk); width:44px; height:44px; border-radius:8px; cursor:pointer}
+.menu-btn{display:none; background:color-mix(in srgb, var(--desk-deep) 88%, transparent); box-shadow:0 4px 12px -4px rgba(0,0,0,.5); border:0; color:var(--on-desk); width:44px; height:44px; border-radius:8px; cursor:pointer}
 .menu-btn span{display:block; width:22px; height:2px; background:currentColor; margin:5px auto; transition:transform .3s, opacity .2s}
 .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
 .menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 @media (max-width:760px){
   .menu-btn{display:block}
-  .nav{position:absolute; top:72px; left:1rem; right:1rem; flex-direction:column; align-items:stretch; background:var(--paper); padding:.6rem; border-radius:10px; box-shadow:var(--shadow);
+  .nav{position:absolute; top:78px; left:1rem; right:1rem; flex-direction:column; align-items:stretch; background:var(--paper); padding:.6rem; border-radius:10px; box-shadow:var(--shadow);
     transform-origin:top; transform:scaleY(.9); opacity:0; visibility:hidden; transition:all .22s}
   .nav.open{transform:none; opacity:1; visibility:visible}
   .nav a{color:var(--ink); padding:.8rem 1rem}
@@ -231,7 +228,12 @@ main,header,footer{position:relative; z-index:1}
 footer{color:var(--on-desk-soft); padding:3rem 0 4.5rem; font-size:.92rem}
 footer .wrap{display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; border-top:1px solid rgba(255,255,255,.12); padding-top:1.5rem}
 footer a{color:var(--on-desk)}
-.fbrand{display:flex; align-items:center; gap:.7rem}
+.fbrand{display:flex; align-items:center; gap:.9rem; flex-wrap:wrap}
+.flogo{display:block; height:44px; width:auto; background:#FFFFFF; padding:3px 9px; border-radius:8px}
+.banner{position:relative; z-index:1; background:#FDFEFD; display:flex; justify-content:center; padding:clamp(1rem, 3vw, 2.2rem) 1rem; box-shadow:0 12px 30px -12px rgba(0,0,0,.55)}
+.banner picture{display:block}
+.banner img{display:block; width:min(88vw, 620px, calc(82vh * .8815)); height:auto; animation:bannerIn 1s ease both}
+@keyframes bannerIn{from{opacity:0; transform:scale(.97)} to{opacity:1; transform:none}}
 
 /* ---------- back to top ---------- */
 .totop{position:fixed; right:calc(1.25rem + env(safe-area-inset-right,0px)); bottom:calc(1.25rem + env(safe-area-inset-bottom,0px)); z-index:30; width:56px; height:56px; border-radius:50%; border:0; cursor:pointer;
@@ -258,12 +260,16 @@ footer a{color:var(--on-desk)}
 
 <div class="desk" id="desk" aria-hidden="true"></div>
 
+<section class="banner" id="page-top" aria-label="Taxkeeping LLC">
+  <picture>
+    <source srcset="assets/taxkeeping-aspen-mountains.webp" type="image/webp">
+    <img src="assets/taxkeeping-aspen-mountains.jpg" width="1280" height="1452" alt="Taxkeeping LLC artwork: golden aspen trees along a mountain trail beneath snowcapped Colorado peaks">
+  </picture>
+</section>
+
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="#hero" aria-label="Taxkeeping LLC home">
-      <span class="mark"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 5h27l13 13v41H13z" fill="#FCFCFA" stroke="#17232B" stroke-width="3.5" stroke-linejoin="round"/><path d="M40 5v13h13z" fill="#F4DC4A" stroke="#17232B" stroke-width="3.5" stroke-linejoin="round"/><rect x="19" y="12" width="16" height="6" rx="1.5" fill="#F4DC4A"/><path d="M20 15h14M20 23h10" stroke="#17232B" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="35" r="7" fill="#1F6B4A"/><path d="M29.6 38.5 27 51h12l-2.6-12.5z" fill="#1F6B4A"/></svg></span>
-      <span class="word"><span class="wm"><b>Tax</b>keeping<i>LLC</i></span><small>Your taxes, kept.</small></span>
-    </a>
+    <a class="brand" href="#page-top" aria-label="Taxkeeping LLC, back to top"><img class="logo" src="assets/taxkeeping-logo.svg" width="1318" height="592" alt="Taxkeeping LLC"></a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#services">Services</a>
@@ -431,7 +437,7 @@ footer a{color:var(--on-desk)}
 
 <footer>
   <div class="wrap">
-    <div class="fbrand"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 5h27l13 13v41H13z" fill="#FCFCFA" stroke="#17232B" stroke-width="3.5" stroke-linejoin="round"/><path d="M40 5v13h13z" fill="#F4DC4A" stroke="#17232B" stroke-width="3.5" stroke-linejoin="round"/><rect x="19" y="12" width="16" height="6" rx="1.5" fill="#F4DC4A"/><path d="M20 15h14M20 23h10" stroke="#17232B" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="35" r="7" fill="#1F6B4A"/><path d="M29.6 38.5 27 51h12l-2.6-12.5z" fill="#1F6B4A"/></svg><span>&copy; <span id="yr">2026</span> Taxkeeping LLC. All rights reserved.</span></div>
+    <div class="fbrand"><img class="flogo" src="assets/taxkeeping-logo.svg" width="1318" height="592" alt="Taxkeeping LLC"><span>&copy; <span id="yr">2026</span> Taxkeeping LLC. All rights reserved.</span></div>
     <div><a href="mailto:candy@taxkeepingllc.com">candy@taxkeepingllc.com</a></div>
   </div>
 </footer>
