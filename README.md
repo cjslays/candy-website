@@ -23,8 +23,6 @@ One-page static site for Taxkeeping LLC. No build step. Plain HTML, CSS, and Jav
 Every push to the main branch redeploys the site automatically.
 
 ## Contact form
-The form sends submissions to candy@taxkeepingllc.com through [FormSubmit](https://formsubmit.co).
+The form sends submissions to candy@taxkeepingllc.com through [Web3Forms](https://web3forms.com).
 
-The first submission from the live site triggers an activation email to that address. Click the link in that email to start receiving messages.
-
-To change the recipient, search `index.html` for `candy@taxkeepingllc.com` and update both places it appears.
+The access key in `index.html` (the hidden `access_key` field) is tied to candy@taxkeepingllc.com. To change where messages go, create a new access key for the new address at web3forms.com and replace the key in `index.html`.
