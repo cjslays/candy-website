@@ -69,19 +69,20 @@ a{color:inherit}
 main,header,footer{position:relative; z-index:1}
 
 /* ---------- header ---------- */
-.top{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; transition:background .3s, box-shadow .3s}
-.top.scrolled{background:color-mix(in srgb, var(--desk-deep) 88%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.top{position:fixed; top:0; left:0; right:0; z-index:40; padding-top:env(safe-area-inset-top,0px); background:rgba(252,251,247,.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 rgba(23,35,43,.08); transition:box-shadow .3s}
+.top.scrolled{box-shadow:0 1px 0 rgba(23,35,43,.08), 0 8px 24px -10px rgba(0,0,0,.45)}
+body{padding-top:calc(78px + env(safe-area-inset-top,0px))}
 .top .wrap{display:flex; align-items:center; justify-content:space-between; height:78px; gap:1rem}
 .brand{display:flex; align-items:center; text-decoration:none; border-radius:10px}
-.brand .logo{display:block; height:58px; width:auto; background:#FFFFFF; padding:4px 12px; border-radius:10px; box-shadow:0 6px 16px -6px rgba(0,0,0,.5); transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.brand .logo{display:block; height:62px; width:auto; transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .brand:hover .logo{transform:translateY(-2px) scale(1.03)}
-@media (max-width:420px){.brand .logo{height:50px; padding:3px 10px}}
+@media (max-width:420px){.brand .logo{height:54px}}
 .nav{display:flex; align-items:center; gap:.35rem}
-.nav a{color:var(--on-desk); text-decoration:none; font-weight:500; font-size:.95rem; padding:.5rem .8rem; border-radius:6px; transition:background .2s}
-.nav a:hover{background:rgba(255,255,255,.1)}
+.nav a{color:#17232B; text-decoration:none; font-weight:500; font-size:.95rem; padding:.5rem .8rem; border-radius:6px; transition:background .2s}
+.nav a:hover{background:rgba(23,35,43,.07)}
 .nav a.cta{background:var(--hi); color:#17232B; font-weight:700; margin-left:.4rem}
 .nav a.cta:hover{background:#fbe56c}
-.menu-btn{display:none; background:color-mix(in srgb, var(--desk-deep) 88%, transparent); box-shadow:0 4px 12px -4px rgba(0,0,0,.5); border:0; color:var(--on-desk); width:44px; height:44px; border-radius:8px; cursor:pointer}
+.menu-btn{display:none; background:none; border:0; color:#17232B; width:44px; height:44px; border-radius:8px; cursor:pointer}
 .menu-btn span{display:block; width:22px; height:2px; background:currentColor; margin:5px auto; transition:transform .3s, opacity .2s}
 .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
@@ -92,6 +93,7 @@ main,header,footer{position:relative; z-index:1}
     transform-origin:top; transform:scaleY(.9); opacity:0; visibility:hidden; transition:all .22s}
   .nav.open{transform:none; opacity:1; visibility:visible}
   .nav a{color:var(--ink); padding:.8rem 1rem}
+  .nav{top:calc(78px + env(safe-area-inset-top,0px))}
   .nav a:hover{background:var(--paper-edge)}
   .nav a.cta{margin:.3rem 0 0; text-align:center}
 }
@@ -261,12 +263,6 @@ footer a{color:var(--on-desk)}
 
 <div class="desk" id="desk" aria-hidden="true"></div>
 
-<section class="banner" id="page-top" aria-label="Taxkeeping LLC">
-  <picture>
-    <img src="assets/taxkeeping-aspen-mountains.webp" width="1200" height="1364" alt="Taxkeeping LLC artwork: golden aspen trees along a mountain trail beneath snowcapped Colorado peaks">
-  </picture>
-</section>
-
 <header class="top" id="top">
   <div class="wrap">
     <a class="brand" href="#page-top" aria-label="Taxkeeping LLC, back to top"><img class="logo" src="assets/taxkeeping-logo.svg" width="1318" height="592" alt="Taxkeeping LLC"></a>
@@ -279,6 +275,14 @@ footer a{color:var(--on-desk)}
     </nav>
   </div>
 </header>
+
+<section class="banner" id="page-top" aria-label="Taxkeeping LLC">
+  <picture>
+    <img src="assets/taxkeeping-aspen-mountains.webp" width="1200" height="1364" alt="Taxkeeping LLC artwork: golden aspen trees along a mountain trail beneath snowcapped Colorado peaks">
+  </picture>
+</section>
+
+
 
 <main>
   <!-- HERO -->
