@@ -377,7 +377,7 @@ footer a{color:var(--on-desk)}
             <p>Tell us a little about what you need. Please don't include Social Security numbers or account numbers here.</p>
           </div>
 
-          <form id="contactForm" action="https://formsubmit.co/candy@taxkeepingllc.com" method="POST" novalidate>
+          <form id="contactForm" action="https://formsubmit.co/e31fd4dc6283852672fc334ecc0b0280" method="POST" novalidate>
             <input type="hidden" name="_subject" value="New inquiry from the Taxkeeping LLC website">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_captcha" value="false">
@@ -741,7 +741,7 @@ footer a{color:var(--on-desk)}
     sendBtn.disabled = true; sendBtn.textContent = 'Sending…';
     const data = Object.fromEntries(new FormData(form).entries());
     try{
-      const res = await fetch('https://formsubmit.co/ajax/candy@taxkeepingllc.com', {
+      const res = await fetch('https://formsubmit.co/ajax/e31fd4dc6283852672fc334ecc0b0280', {
         method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(data)
       });
       const out = await res.json().catch(()=>({}));
@@ -750,7 +750,7 @@ footer a{color:var(--on-desk)}
       sent.classList.add('show'); sent.focus();
     }catch(err){
       status.className='status bad show';
-      status.innerHTML = `Your message didn't go through. Try again, or email <a href="mailto:candy@taxkeepingllc.com?subject=${encodeURIComponent('Website inquiry')}&body=${encodeURIComponent(data.message||'')}">candy@taxkeepingllc.com</a> directly.`;
+      status.innerHTML = `Your message didn't go through. Try again, or email <a href="mailto:candy@taxkeepingllc.com?subject=${encodeURIComponent('Website inquiry')}&body=${encodeURIComponent(data.message||'')}">candy@taxkeepingllc.com</a> directly.` + (err && err.message && err.message !== 'Send failed' && err.message !== 'Failed to fetch' ? `<br><small style="font-weight:400">Details: ${String(err.message).replace(/[<>&]/g,'')}</small>` : '');
     }finally{
       sendBtn.disabled = false; sendBtn.textContent = 'Send message';
     }
