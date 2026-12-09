@@ -287,7 +287,7 @@ footer a{color:var(--on-desk)}
         </div>
         <div class="sheet-body">
           <h1><span class="hl">Your taxes, kept in order all year.</span></h1>
-          <p class="lead">We prepare your returns, keep your books, run payroll, and track every deadline, so tax season is a signature instead of a scramble.</p>
+          <p class="lead">We prepare your tax returns, help you keep your books, and track every deadline, so tax season is a signature instead of a scramble.</p>
           <div class="btns">
             <a class="btn btn-ink" href="#contact">Send us a message</a>
             <a class="btn btn-line" href="#services">See our services</a>
@@ -313,7 +313,7 @@ footer a{color:var(--on-desk)}
         <div class="sheet-body">
           <div class="sec-intro">
             <h2>Everything your return depends on</h2>
-            <p>Pick one service or hand us the whole stack. Each engagement starts with a conversation about what you actually need.</p>
+            <p>Each engagement starts with a conversation about what you actually need.</p>
           </div>
           <ul class="lines" id="lines"></ul>
         </div>
@@ -355,7 +355,7 @@ footer a{color:var(--on-desk)}
         <div class="sheet-body">
           <div class="steps">
             <div class="step"><div class="n">1</div><h3>Tell us what you need</h3><p>Fill out the form below. We'll follow up to talk through your situation and give you a clear quote.</p></div>
-            <div class="step"><div class="n">2</div><h3>Share your documents</h3><p>Send your W-2s, 1099s, receipts, and statements. We'll tell you exactly what's missing.</p></div>
+            <div class="step"><div class="n">2</div><h3>Securely upload tax documents to SmartVault.</h3><p>Send your W-2s, 1099s, receipts, and statements. We'll tell you exactly what's missing.</p></div>
             <div class="step"><div class="n">3</div><h3>Review, sign, file</h3><p>We prepare everything, walk you through it, and file once you approve. Then we keep you on track for next year.</p></div>
           </div>
         </div>
@@ -644,8 +644,8 @@ footer a{color:var(--on-desk)}
   const services = [
     {name:'Individual tax returns', sub:'Federal and state returns, done right the first time', inc:['W-2, retirement, and Social Security income','Investments, rental property, and side income','E-file with direct deposit of your refund','Prior-year and amended returns']},
     {name:'Small business tax returns', sub:'Sole proprietors, LLCs, partnerships, and S corps', inc:['Schedule C for sole proprietors and single-member LLCs','Partnership (1065) and S corporation (1120-S) returns','K-1s prepared for each owner','Depreciation and deduction review']},
-    {name:'Bookkeeping', sub:'Clean, current books every month', inc:['Monthly bank and credit card reconciliation','Transactions categorized for tax time','Profit & loss and balance sheet reports','Catch-up bookkeeping for past months']},
-    {name:'Payroll & 1099s', sub:'Pay your people and stay compliant', inc:['Payroll processing and pay stubs','Quarterly 941 and state payroll filings','Year-end W-2s for employees','1099-NEC forms for contractors']},
+    {name:'Bookkeeping', sub:'Keep your books clean and current.', inc:['Assist you in setting up and maintaining your books.']},
+    {name:'1099s', sub:'Prepare 1099s', inc:['Prepare 1099-MISC.','Prepare 1099-NEC','Prepare 1099 INT']},
     {name:'Tax planning & estimated payments', sub:'Fewer surprises when you file', inc:['Quarterly estimated tax calculations','Planning for a new business, home, or retirement','Entity choice guidance (LLC vs. S corp)','Mid-year check-ins to adjust withholding']},
     {name:'IRS & state notices', sub:'Got a letter? Send it our way', inc:['Review of IRS and state notices','Written responses and supporting documents','Payment plan setup','Correcting past filing issues']}
   ];
@@ -659,7 +659,7 @@ footer a{color:var(--on-desk)}
         <span class="lbox" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
       </button>
       <div class="ldetail" id="${id}" role="region" aria-label="${s.name} details"><div><div class="ldetail-in">
-        <ul>${s.inc.map(x=>`<li>${x}</li>`).join('')}</ul>
+        ${s.inc.length ? `<ul>${s.inc.map(x=>`<li>${x}</li>`).join('')}</ul>` : '<span></span>'}
         <button class="ask" type="button" data-svc="${s.name}">Ask about this service</button>
       </div></div></div>`;
     list.appendChild(li);
