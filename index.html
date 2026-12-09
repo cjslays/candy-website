@@ -69,8 +69,8 @@ a{color:inherit}
 main,header,footer{position:relative; z-index:1}
 
 /* ---------- header ---------- */
-.top{position:fixed; top:0; left:0; right:0; z-index:40; padding-top:env(safe-area-inset-top,0px); background:rgba(252,251,247,.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 rgba(23,35,43,.08); transition:box-shadow .3s}
-.top.scrolled{box-shadow:0 1px 0 rgba(23,35,43,.08), 0 8px 24px -10px rgba(0,0,0,.45)}
+.top{position:fixed; top:0; left:0; right:0; z-index:40; padding-top:env(safe-area-inset-top,0px); background:color-mix(in srgb, var(--desk-deep) 88%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 rgba(255,255,255,.06); transition:box-shadow .3s}
+.top.scrolled{box-shadow:0 1px 0 rgba(255,255,255,.06), 0 8px 24px -10px rgba(0,0,0,.5)}
 body{padding-top:calc(78px + env(safe-area-inset-top,0px))}
 .top .wrap{display:flex; align-items:center; justify-content:space-between; height:78px; gap:1rem}
 .brand{display:flex; align-items:center; text-decoration:none; border-radius:10px}
@@ -78,11 +78,11 @@ body{padding-top:calc(78px + env(safe-area-inset-top,0px))}
 .brand:hover .logo{transform:translateY(-2px) scale(1.03)}
 @media (max-width:420px){.brand .logo{height:54px}}
 .nav{display:flex; align-items:center; gap:.35rem}
-.nav a{color:#17232B; text-decoration:none; font-weight:500; font-size:.95rem; padding:.5rem .8rem; border-radius:6px; transition:background .2s}
-.nav a:hover{background:rgba(23,35,43,.07)}
+.nav a{color:var(--on-desk); text-decoration:none; font-weight:500; font-size:.95rem; padding:.5rem .8rem; border-radius:6px; transition:background .2s}
+.nav a:hover{background:rgba(255,255,255,.1)}
 .nav a.cta{background:var(--hi); color:#17232B; font-weight:700; margin-left:.4rem}
 .nav a.cta:hover{background:#fbe56c}
-.menu-btn{display:none; background:none; border:0; color:#17232B; width:44px; height:44px; border-radius:8px; cursor:pointer}
+.menu-btn{display:none; background:color-mix(in srgb, var(--desk-deep) 88%, transparent); box-shadow:0 4px 12px -4px rgba(0,0,0,.5); border:0; color:var(--on-desk); width:44px; height:44px; border-radius:8px; cursor:pointer}
 .menu-btn span{display:block; width:22px; height:2px; background:currentColor; margin:5px auto; transition:transform .3s, opacity .2s}
 .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
