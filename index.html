@@ -17,36 +17,25 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,800;0,900;1,400&display=swap" rel="stylesheet">
 <style>
-/* Robin egg blue sections */
-:root{--robin:#96DED1; --robin-ink:#14343A; --robin-soft:#2F5A5F; --robin-accent:#A3460F;}
+/* Robin egg blue sections with darker blue accents (same look in light and dark mode) */
 :root{
-  --desk:#27433A; --desk-deep:#1B3029; --paper:#FCFCFA; --paper-edge:#E6EAE7;
-  --ink:#17232B; --ink-soft:#4E5D66; --rule:#C8D0D2; --hi:#F4DC4A; --hi-ink:#17232B;
-  --red:#B3302B; --green:#1F6B4A; --on-desk:#F2F5F3; --on-desk-soft:#B9C9C1;
+  --desk:#27433A; --desk-deep:#1B3029;
+  --paper:#96DED1; --paper-edge:#82D2C4;
+  --ink:#0F3A4C; --ink-soft:#1F4753; --rule:#4E9A90; --hi:#4AA3C4; --hi-ink:#0F3A4C;
+  --red:#A3221C; --green:#14587A; --on-desk:#F2F5F3; --on-desk-soft:#B9C9C1;
+  --robin:#96DED1; --robin-ink:#0F3A4C; --robin-soft:#1F4753; --robin-accent:#14587A;
   --shadow:0 1px 0 rgba(0,0,0,.08), 0 18px 40px -18px rgba(0,0,0,.55);
   --font:"Public Sans", "Helvetica Neue", Arial, sans-serif;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
   color-scheme:light;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --desk:#15241F; --desk-deep:#0E1915; --paper:#1C2622; --paper-edge:#2A3732;
-    --ink:#E9EEEB; --ink-soft:#A7B5AE; --rule:#34433D; --hi:#6E6215; --hi-ink:#FFF8D6;
-    --red:#F08A80; --green:#7FD1A6; --on-desk:#E9EEEB; --on-desk-soft:#94A79E; color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --desk:#15241F; --desk-deep:#0E1915; --paper:#1C2622; --paper-edge:#2A3732;
-  --ink:#E9EEEB; --ink-soft:#A7B5AE; --rule:#34433D; --hi:#6E6215; --hi-ink:#FFF8D6;
-  --red:#F08A80; --green:#7FD1A6; --on-desk:#E9EEEB; --on-desk-soft:#94A79E; color-scheme:dark;
-}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth; scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px)}
 body{margin:0; font-family:var(--font); color:var(--ink); background:var(--desk); line-height:1.6; font-size:1.0625rem; -webkit-font-smoothing:antialiased; overflow-x:hidden}
 img,svg{max-width:100%}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--hi); outline-offset:3px; border-radius:4px}
+:focus-visible{outline:3px solid #14587A; outline-offset:3px; border-radius:4px}
 .wrap{width:min(1120px, 100% - 2.5rem); margin-inline:auto}
 
 /* ---------- desk background ---------- */
@@ -134,7 +123,7 @@ body{padding-top:calc(81px + env(safe-area-inset-top,0px))}
 .line{border-bottom:1px solid var(--rule)}
 .line-btn{all:unset; box-sizing:border-box; width:100%; display:grid; grid-template-columns:3rem 1fr auto; align-items:center; gap:1rem; padding:1.15rem .4rem; cursor:pointer; transition:background .2s}
 .line-btn:hover{background:color-mix(in srgb, var(--hi) 22%, transparent)}
-.line-btn:focus-visible{outline:3px solid var(--hi); outline-offset:-3px}
+.line-btn:focus-visible{outline:3px solid #14587A; outline-offset:-3px}
 .lno{font-weight:900; font-size:1.05rem; color:var(--ink-soft); font-variant-numeric:tabular-nums}
 .lname{font-weight:700; font-size:clamp(1.05rem, 2.2vw, 1.3rem); letter-spacing:-.01em}
 .lname small{display:block; font-weight:400; font-size:.92rem; color:var(--ink-soft); letter-spacing:0; margin-top:.1rem}
@@ -203,11 +192,9 @@ body{padding-top:calc(81px + env(safe-area-inset-top,0px))}
 .box input,.box select,.box textarea{width:100%; font:inherit; font-size:1.05rem; color:var(--ink); background:transparent; border:0; padding:.3rem 0 .15rem; outline:none; border-radius:0}
 .box select{appearance:none; -webkit-appearance:none; cursor:pointer; background-image:linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position:calc(100% - 12px) 55%, calc(100% - 7px) 55%; background-size:5px 5px; background-repeat:no-repeat}
 .box select{background-color:var(--paper); color-scheme:light}
-.box select option, .box select optgroup{background-color:#FFFFFF; color:#17232B}
-.box select option:checked{background-color:#F4DC4A; color:#17232B}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .box select{color-scheme:dark} :root:not([data-theme="light"]) .box select option{background-color:#24302B; color:#E9EEEB}}
-:root[data-theme="dark"] .box select{color-scheme:dark}
-:root[data-theme="dark"] .box select option{background-color:#24302B; color:#E9EEEB}
+.box select option, .box select optgroup{background-color:#C6EDE6; color:#0F3A4C}
+.box select option:checked{background-color:#7FCFC2; color:#0F3A4C}
+.box input::placeholder,.box textarea::placeholder{color:#3D6670; opacity:1}
 .box textarea{resize:vertical; min-height:8rem; line-height:1.5}
 .box .err{display:none; font-size:.82rem; color:var(--red); font-weight:600}
 .box.invalid{background:color-mix(in srgb, var(--red) 8%, transparent)}
