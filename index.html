@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Taxkeeping LLC | Your taxes, kept.">
 <meta property="og:description" content="Individual and small business tax returns, bookkeeping, 1099s, and year-round tax planning.">
-<meta property="og:image" content="https://taxkeepingllc.com/assets/taxkeeping-logo.png">
+<meta property="og:image" content="https://taxkeepingllc.com/taxkeeping-logo.png">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,10 +61,8 @@ a{color:inherit}
 .rot svg{display:block; width:100%; height:auto}
 @keyframes drop{from{opacity:0; transform:translate(-30px,-70px) rotate(8deg) scale(1.06)} to{opacity:1; transform:none}}
 @media (max-width:900px){.item{--s:.62} .item.hide-sm{display:none}}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rot{opacity:.78}}
-:root[data-theme="dark"] .rot{opacity:.78}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tint{background:rgba(8,16,13,.78)}}
-:root[data-theme="dark"] .tint{background:rgba(8,16,13,.78)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tint{background:linear-gradient(180deg, rgba(10,12,10,.30), rgba(10,12,10,.18) 45%, rgba(10,12,10,.42))}}
+:root[data-theme="dark"] .tint{background:linear-gradient(180deg, rgba(10,12,10,.30), rgba(10,12,10,.18) 45%, rgba(10,12,10,.42))}
 
 main,header,footer{position:relative; z-index:1}
 
@@ -80,7 +78,7 @@ body{padding-top:calc(81px + env(safe-area-inset-top,0px))}
 .nav{display:flex; align-items:center; gap:.35rem}
 .nav a{color:#2B2620; text-decoration:none; font-weight:500; font-size:.95rem; padding:.5rem .8rem; border-radius:6px; transition:background .2s}
 .nav a:hover{background:rgba(224,122,31,.14)}
-.nav a.cta{background:var(--hi); color:#17232B; font-weight:700; margin-left:.4rem}
+.nav a.cta{background:#F4DC4A; color:#17232B; font-weight:700; margin-left:.4rem}
 .nav a.cta:hover{background:#fbe56c}
 .menu-btn{display:none; background:none; border:0; color:#2B2620; width:44px; height:44px; border-radius:8px; cursor:pointer}
 .menu-btn span{display:block; width:22px; height:2px; background:currentColor; margin:5px auto; transition:transform .3s, opacity .2s}
@@ -266,7 +264,7 @@ footer a{color:var(--on-desk)}
 
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="#page-top" aria-label="Taxkeeping LLC, back to top"><img class="logo" src="assets/taxkeeping-logo.svg" width="1318" height="592" alt="Taxkeeping LLC"></a>
+    <a class="brand" href="#page-top" aria-label="Taxkeeping LLC, back to top"><img class="logo" src="taxkeeping-logo.svg" width="1318" height="592" alt="Taxkeeping LLC"></a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#services">Services</a>
@@ -279,7 +277,7 @@ footer a{color:var(--on-desk)}
 
 <section class="banner" id="page-top" aria-label="Taxkeeping LLC">
   <picture>
-    <img src="assets/taxkeeping-aspen-mountains.webp" width="1200" height="1364" alt="Taxkeeping LLC artwork: golden aspen trees along a mountain trail beneath snowcapped Colorado peaks">
+    <img src="taxkeeping-aspen-mountains.webp" width="1200" height="1364" alt="Taxkeeping LLC artwork: golden aspen trees along a mountain trail beneath snowcapped Colorado peaks">
   </picture>
 </section>
 
@@ -442,7 +440,7 @@ footer a{color:var(--on-desk)}
 
 <footer>
   <div class="wrap">
-    <div class="fbrand"><img class="flogo" src="assets/taxkeeping-logo.svg" width="1318" height="592" alt="Taxkeeping LLC"><span>&copy; <span id="yr">2026</span> Taxkeeping LLC. All rights reserved.</span></div>
+    <div class="fbrand"><img class="flogo" src="taxkeeping-logo.svg" width="1318" height="592" alt="Taxkeeping LLC"><span>&copy; <span id="yr">2026</span> Taxkeeping LLC. All rights reserved.</span></div>
     <div><a href="mailto:candy@taxkeepingllc.com">candy@taxkeepingllc.com</a></div>
   </div>
 </footer>
@@ -459,7 +457,7 @@ footer a{color:var(--on-desk)}
 
   /* ================= Colorado aspen grove (illustrated) ================= */
   const deskEl = document.getElementById('desk');
-  const grove = document.createElement('div'); grove.className='aspens'; grove.innerHTML = '<img src="assets/taxkeeping-background.webp" alt="" width="1672" height="941" decoding="async">';
+  const grove = document.createElement('div'); grove.className='aspens'; grove.innerHTML = '<img src="taxkeeping-background.webp" alt="" width="1672" height="941" decoding="async">';
   const tint = document.createElement('div'); tint.className='tint';
   deskEl.appendChild(grove); deskEl.appendChild(tint);
 

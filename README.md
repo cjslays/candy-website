@@ -5,8 +5,9 @@ One-page static site for Taxkeeping LLC. No build step. Plain HTML, CSS, and Jav
 ## Files
 - `index.html`: the website
 - `favicon.svg`: browser tab icon
-- `assets/taxkeeping-logo.svg`: site logo (also `taxkeeping-logo.png`)
-- `assets/taxkeeping-aspen-mountains.webp`: aspen and mountains artwork shown at the top of the page
+- `taxkeeping-logo.svg`: site logo (also `taxkeeping-logo.png`)
+- `taxkeeping-background.webp`: page background scenery
+- `taxkeeping-aspen-mountains.webp`: aspen and mountains artwork shown at the top of the page
 - `404.html`: shown for missing pages
 - `_headers`: security and caching headers for Cloudflare
 - `robots.txt`: allows search engines to index the site
