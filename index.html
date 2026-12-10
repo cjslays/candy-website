@@ -17,6 +17,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,800;0,900;1,400&display=swap" rel="stylesheet">
 <style>
+/* Robin egg blue sections */
+:root{--robin:#96DED1; --robin-ink:#14343A; --robin-soft:#2F5A5F; --robin-accent:#A3460F;}
 :root{
   --desk:#27433A; --desk-deep:#1B3029; --paper:#FCFCFA; --paper-edge:#E6EAE7;
   --ink:#17232B; --ink-soft:#4E5D66; --rule:#C8D0D2; --hi:#F4DC4A; --hi-ink:#17232B;
@@ -157,13 +159,13 @@ body{padding-top:calc(81px + env(safe-area-inset-top,0px))}
 }
 
 /* ---------- deadlines ---------- */
-.deadlines{color:var(--on-desk)}
+.deadlines{color:var(--robin-ink)}
 .dl-grid{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:clamp(1.5rem, 5vw, 4rem); align-items:center}
 .dl-grid h2{font-size:clamp(1.8rem, 4vw, 2.6rem); line-height:1.1; letter-spacing:-.025em; margin:0 0 .6rem; font-weight:900}
-.dl-grid > div:first-child{background:color-mix(in srgb, var(--desk-deep) 86%, transparent); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-radius:6px; padding:clamp(1.3rem, 3.5vw, 2.4rem); box-shadow:var(--shadow)}
-.dl-grid > div > p{color:var(--on-desk-soft); margin:0 0 1.6rem; max-width:32em}
+.dl-grid > div:first-child{background:var(--robin); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-radius:6px; padding:clamp(1.3rem, 3.5vw, 2.4rem); box-shadow:var(--shadow)}
+.dl-grid > div > p{color:var(--robin-soft); margin:0 0 1.6rem; max-width:32em}
 .count{display:flex; align-items:baseline; gap:.9rem; flex-wrap:wrap}
-.count .days{font-size:clamp(4.5rem, 14vw, 8.5rem); font-weight:900; line-height:.85; letter-spacing:-.05em; color:var(--hi); font-variant-numeric:tabular-nums}
+.count .days{font-size:clamp(4.5rem, 14vw, 8.5rem); font-weight:900; line-height:.85; letter-spacing:-.05em; color:var(--robin-accent); font-variant-numeric:tabular-nums}
 .count .what{font-size:1.1rem; max-width:15em; line-height:1.35}
 .count .what b{display:block; font-size:1.25rem}
 .dl-list{background:var(--paper); color:var(--ink); border-radius:3px; box-shadow:var(--shadow); padding:.4rem 0; transform:rotate(.8deg)}
@@ -226,9 +228,9 @@ body{padding-top:calc(81px + env(safe-area-inset-top,0px))}
 @media (max-width:640px){.fgrid{grid-template-columns:1fr}}
 
 /* ---------- footer ---------- */
-footer{color:var(--on-desk-soft); padding:3rem 0 4.5rem; font-size:.92rem; background:color-mix(in srgb, var(--desk-deep) 92%, transparent); margin-top:2rem}
-footer .wrap{display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; border-top:1px solid rgba(255,255,255,.12); padding-top:1.5rem}
-footer a{color:var(--on-desk)}
+footer{color:var(--robin-soft); padding:3rem 0 4.5rem; font-size:.92rem; background:var(--robin); margin-top:2rem}
+footer .wrap{display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding-top:0}
+footer a{color:var(--robin-ink); font-weight:600}
 .fbrand{display:flex; align-items:center; gap:.9rem; flex-wrap:wrap}
 .flogo{display:block; height:44px; width:auto; background:#FFFFFF; padding:3px 9px; border-radius:8px}
 .banner{position:relative; z-index:1; display:flex; justify-content:center; padding:clamp(1rem, 3vw, 2.2rem) 1rem 0}
